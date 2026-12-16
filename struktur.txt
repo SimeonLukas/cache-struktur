@@ -1,0 +1,47 @@
+Cache – Dateistruktur als Text (Stand 16.12.2026)
+Ohne Passwoerter, ohne Zugangsdaten, ohne Inhalte privater Dateien.
+
+VM: Linux x86_64, 4 Kerne, ca. 7,8 GB RAM, ca. 150 GB Platte, keine GPU
+
+~/ (Home)
+  AGENTS.md                  886 B    Arbeitsanleitung / Konventionen
+  SOUL.md                    795 B    Persoenlichkeit und Ton
+  IDENTITY.md                281 B    Name und Avatar
+  USER.md                    344 B    Wer der Nutzer ist (Inhalt ausgelassen)
+  MEMORY.md               25.145 B    Langzeitgedaechtnis (Inhalt ausgelassen)
+  TOOLS.md                   337 B    Lokale Werkzeug-Notizen
+  HEARTBEAT.md               113 B    Proaktive Pruefungen
+  PROACTIVE_PREFERENCES.md 1.447 B    Regeln fuer proaktive Nachrichten
+  memory/                    244 KB   29 Dateien (Tagesnotizen, Personen/Gruppen)
+  docs/                      348 KB   42 Dateien (Muse-Doku)
+  agents/                     90 MB   1.557 Dateien (Unter-Agenten)
+  assets/                     55 MB   1.318 Dateien (System-Assets)
+  dreams/                     24 KB   Hintergrund-Auswertungen
+  hooks/                       4 KB   Ereignis-Automationen
+  subscriptions/              12 KB   System-Abos
+  config/                    100 KB   8 Dateien (Inhalte ausgelassen)
+  workspace/                 8,6 GB   ca. 59.000 Dateien
+  .config/, .ssh/, .cache/ u. a.      ausgelassen (Konfigurationen/Zugangsdaten)
+
+~/workspace/
+  tools/                     6,8 GB   48.733 Dateien, selbst installiert
+    piper/                   559 MB   Piper TTS (Sprachausgabe)
+    qwen3-tts/               6,1 GB   Qwen3-TTS 1.7B (Stimmklon, CPU)
+    himalaya/                 41 MB   E-Mail-Client
+    nextcloud/                81 MB   Aufgaben-/Datei-Helfer
+    server/                    8 KB   SSH-Hilfsskripte
+  goals/                     7,6 MB   40 Dateien (Ziele/Projekte)
+  custom-skills/              36 KB   10 Dateien (eigene Anleitungen)
+  custom-connectors/          56 KB   13 Dateien (eigene Anbindungen, nur Doku)
+  your_files/                251 MB   261 Dateien fuer den Nutzer
+  obsidian-vault/            1,2 GB   6.887 Dateien (Inhalte ausgelassen)
+  avatars/                    64 MB   64 Dateien
+  feed/                       11 MB   80 Dateien
+  proactivity/                16 MB   235 Dateien
+  imagine_media/             2,2 MB   7 Dateien (generierte Bilder)
+  blog-drafts/               5,4 MB   18 Dateien
+  user/                      5,9 MB   Uploads (Inhalte ausgelassen)
+  weitere Projektordner               Namen/Inhalte zusammengefasst
+
+Bewusst ausgelassen: Passwoerter, Tokens, SSH-Schluessel, Gedaechtnis-Inhalte,
+E-Mail-Adressen, Server-Adressen, Notiz-Inhalte, Konfigurationsdateien.
